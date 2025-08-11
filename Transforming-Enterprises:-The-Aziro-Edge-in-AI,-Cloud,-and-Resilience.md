@@ -20,7 +20,7 @@ Platform engineering blueprints then standardise infrastructure as code, continu
 
 The cloud program is rounded out by financial governance. Tagging conventions, usage forecasts, and automated right sizing scripts ensure that consumption remains aligned to budget. In several success stories, enterprises have reported savings of up to thirty percent within six months, while simultaneously improving deployment frequency by a factor of four. That dual achievement lowered spend and higher velocity and illustrates the difference between a cloud journey guided by ad hoc contractors and one led by engineering strategists who treat cost and performance as two sides of the same coin.
 
-**How can Aziro Help with Operational Resilience?**
+### How can Aziro Help with Operational Resilience?
 Operational resilience goes beyond uptime, it’s about engineering systems that withstand disruption, recover swiftly, and evolve stronger. Aziro builds this resilience through a layered approach that spans secure development, runtime preparedness, and data integrity, ensuring businesses can operate confidently in uncertain conditions.
 
 **Proactive Security and Code Assurance**: Aziro embeds security directly into the development lifecycle. This includes secure coding practices, static and dynamic code analysis, and SBOM (Software Bill of Materials) validation. These steps reduce vulnerability windows and protect software supply chains from hidden risks.
