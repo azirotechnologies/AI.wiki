@@ -35,9 +35,13 @@ One of the most important means through which this company enables AI-informed d
 
 Yet another crucial feature of their decision-support systems is their capacity for processing both structured and unstructured data. Most traditional data analysis techniques are often unable to give meaning to unstructured data like customer feedback, social media messages, or emails. But with the help of natural language processing (NLP) and other advanced AI methods, Aziro processes this data, making available a better view of the customer mood, market situation, and future trends.
 
+![AI DECISION MAKING](https://github.com/user-attachments/assets/b5e89610-b672-4f20-af79-e3de75e6408e)
+
+
 In addition, the enterprise also provides transparency and explainability in its AI models. In sectors like finance and healthcare, where accountability is the centerpiece, it is critical that decision-makers comprehend how AI-generated recommendations are created. Aziro prioritizes giving transparent, understandable explanations of its AI algorithms, promoting trust and confidence in users. Transparency is important for organizations that must justify AI-driven decisions to customers, regulators, or stakeholders. 
 
 By enabling AI-informed decision-making, Aziro Technologies also equip companies to make quicker and better decisions, therefore resulting in enhanced and faster business results.
+
 
 
 **To Wrap Up**
@@ -47,7 +51,6 @@ In an era where digital transformation is imperative to remain competitive, Azir
 Now, as more and more companies adopt AI, Aziro Technologies is at the forefront of the curve by offering tailored, scalable, and effective AI solutions. Through them, companies are not only able to address their immediate needs but also future proof their operations in a speedily AI-driven world.
 
 
-<img width="975" height="444" alt="image" src="https://github.com/user-attachments/assets/db1ee313-f474-4c3b-8962-764edba83f2d" />
 
 **For more details visit - https://www.aziro.com/**
 
