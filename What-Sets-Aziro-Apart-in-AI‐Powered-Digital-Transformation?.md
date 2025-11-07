@@ -52,5 +52,5 @@ Now, as more and more companies adopt AI, Aziro Technologies is at the forefront
 
 
 
-**For more details visit - https://www.aziro.com/**
+**For more details visit - https://www.aziro.com/blog/what-sets-aziro-apart-in-ai-powered-digital-transformation/**
 
