@@ -78,4 +78,4 @@ Education platforms are using agents to personalise learning paths. Agents asses
 Agentic AI represents the next evolution of autonomous intelligence. It leverages advances in large language models, orchestration frameworks and memory management to move beyond reactive chatbots toward agents that plan, decide and act. By delivering measurable efficiency gains and enabling proactive operations, agentic AI addresses the gen‑AI paradox and opens the door to transformative business value. Yet success requires more than technical innovation; it demands thoughtful integration, ethical governance and human‑centred design. As we build digital colleagues that augment our work, we must ensure that autonomy is paired with accountability and that technology remains aligned with human values. Organisations that embrace agentic AI responsibly will not only automate tasks but elevate human creativity and decision‑making, ushering in an era where intelligent agents and people collaborate to solve complex challenges.
 
 
-**Reference- [[aziro](aziro)](https://www.aziro.com/)**
+**Reference- https://www.aziro.com/blog/agentic-ai-the-next-evolution-of-autonomous-intelligence/**
