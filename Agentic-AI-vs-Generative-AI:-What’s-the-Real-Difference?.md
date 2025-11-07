@@ -64,6 +64,6 @@ For mid and senior engineers, this revolution is thrilling. You ascend the abstr
 The fundamental distinction between Generative AI and Agentic AI is autonomy. Generative AI produces one-shot responses to prompts whereas autonomous agents act
  with purpose but it also plans, acts, and learns in cycles. It doesn't simply respond; it accomplishes. This is not merely a change in model structure. It's a change in how we envision human-machine collaboration. For those engineers designing systems in 2025 and beyond, getting AI agents is not an option. It's a necessity. If Generative AI was all about what AI can make, then AI agents is all about what AI can perform. And as it happens, it can do a lot, without needing you to type press enter.
 
-**For more details visit - https://www.aziro.com/**
+**For more details visit - https://www.aziro.com/blog/agentic-ai-vs-generative-ai-whats-the-real-difference/**
 
 
