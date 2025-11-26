@@ -54,4 +54,4 @@ The ultimate goal is autonomous quality engineering. Future systems will analyze
 
 Autonomous quality engineering will evolve from self‑healing scripts to predictive systems that identify risks before tests begin. Continuous learning frameworks will make agents smarter with every execution. Teams that adopt these innovations early will deliver better software faster and remain competitive.
 
-For more details visit- https://www.aziro.com/blog/agentic-ai-in-qa-self-healing-tests-root-cause-detection-beyond/
+For more details visit- https://www.aziro.com/perspectives/blog/agentic-ai-in-qa-self-healing-tests-root-cause-detection-and-beyond
