@@ -62,4 +62,4 @@ With these steps, you build trust and pave the way for an iterative roll‑out. 
 
 Running a startup means embracing uncertainty and moving quickly. Adaptive agents can provide leverage by taking care of repetitive tasks, connecting siloed data and surfacing actionable insights. They don’t replace your judgement; they free up space for it. As you explore this technology, keep your ambitions grounded in specific problems and your team engaged in the process. With a thoughtful approach, you’ll discover that Agentic AI is less about flashy buzzwords and more about giving your company room to breathe as it scales.
 
-For more details visit - https://www.aziro.com/perspectives/blog/agentic-ai-for-startups-how-founders-can-use-agents-to-scale-faster
+For more details visit - https://www.aziro.com/blog/agentic-ai-for-startups-how-founders-can-use-agents-to-scale-faster
