@@ -87,6 +87,6 @@ By matching the right tool to the right task, organisations can achieve stabilit
 
 The move from automation to agency is not about replacing scripts but about extending them. Traditional automation provides structure, repeatability and compliance, forming a solid foundation for stable workflows. Agents add flexibility, context awareness and decision‑making, enabling systems to handle complex, evolving scenarios. When combined thoughtfully, they deliver the best of both worlds, efficiency for routine tasks and autonomy for dynamic challenges. As technology evolves, Agentic AI will likely become as integral to operations as today's process automation, empowering organisations to innovate and respond to change with unprecedented agility
 
-For more details visit - https://www.aziro.com/perspectives/blog/what-can-agentic-ai-do-that-traditional-automation-cannot
+For more details visit - https://www.aziro.com/blog/what-can-agentic-ai-do-that-traditional-automation-cannot
 
 
