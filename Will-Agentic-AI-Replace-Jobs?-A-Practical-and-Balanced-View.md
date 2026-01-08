@@ -60,6 +60,6 @@ By addressing these challenges head‑on, organisations and workers can ensure t
 
 Fears of machines taking over every job are not new. History shows that each technological shift, from mechanisation to the internet has displaced some tasks while creating new forms of work. The rise of Agentic AI continues this pattern. Autonomous agents will automate routine and data‑heavy tasks and will augment complex processes across industries, but they will not replace the need for human creativity, empathy and judgment. The jobs of tomorrow will blend human and machine strengths, requiring organisations to redesign workflows, invest in new capabilities and build trust through transparent governance. Workers who cultivate distinctive expertise, socio‑emotional skills and an understanding of AI systems will thrive in this landscape. Rather than fearing a jobless future, we should view this technology as a catalyst for reinventing work in more fulfilling and impactful ways
 
-
+For more details visit - https://www.aziro.com/en/blog/will-agentic-ai-replace-jobs-a-practical-and-balanced-view
 
 
